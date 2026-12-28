@@ -1,0 +1,9 @@
+HEADLINE: DROID 1.0.1 holds 95658 episodes and 512 hours, of which 78864 are marked successful against the 76,000 quoted, but 20918 episodes (22 percent) carry no instruction at all, 42041 of the 48508 distinct instructions appear exactly once, and a classifier given only episode level motion statistics names which of the 50 most repeated instructions an episode belongs to 0.32 of the time against 0.02 chance.
+
+episodes 95658  frames 27630375  hours_at_15hz 511.7
+successful_episodes 78864  success_rate 0.824  reported_in_paper 76000  difference_pct +3.8
+episodes_with_no_instruction 20918 (21.9 pct)
+annotated_episodes 74740  distinct_instructions 48508  distinct_skeletons 44453
+instructions_used_once 42041 (86.7 pct of distinct, 56.2 pct of annotated episodes)
+top100_instruction_share_of_annotated 9.7 pct
+instruction_from_motion_only top50 balanced accuracy 0.320  chance 0.020  ratio 16.0x  episodes_per_instruction 57
